@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Student Grade Prediction using Artificial Neural Networks
 
 This project develops and optimizes an **Artificial Neural Network (ANN)** to predict student grades (`A`, `B`, `C`, `F`) using academic and engagement features.  
@@ -145,3 +146,6 @@ print("Predicted Grade:", classes[pred][0])
 
 ## 📜 License
 MIT License  
+=======
+# GradePrediction
+>>>>>>> 1ab2db32acfe2c4a3b621a9d20b7f0005413da1b
